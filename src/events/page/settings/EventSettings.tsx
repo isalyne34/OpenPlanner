@@ -86,6 +86,8 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                             <IconButton
                                 size="small"
                                 onClick={() => setExpandedGeneralInfo(!expandedGeneralInfo)}
+                                aria-label="Toggle General Information section"
+                                aria-expanded={expandedGeneralInfo}
                                 sx={{
                                     transform: expandedGeneralInfo ? 'rotate(0deg)' : 'rotate(-90deg)',
                                     transition: '0.3s',
@@ -164,6 +166,8 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                             <IconButton
                                 size="small"
                                 onClick={() => setExpandedMoreDetails(!expandedMoreDetails)}
+                                aria-label="Toggle More details section"
+                                aria-expanded={expandedMoreDetails}
                                 sx={{
                                     transform: expandedMoreDetails ? 'rotate(0deg)' : 'rotate(-90deg)',
                                     transition: '0.3s',
@@ -344,6 +348,8 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                             <IconButton
                                 size="small"
                                 onClick={() => setExpandedTracks(!expandedTracks)}
+                                aria-label="Toggle Tracks, formats & categories section"
+                                aria-expanded={expandedTracks}
                                 sx={{
                                     transform: expandedTracks ? 'rotate(0deg)' : 'rotate(-90deg)',
                                     transition: '0.3s',
