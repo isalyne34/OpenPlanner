@@ -176,7 +176,7 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                             </IconButton>
                         </Box>
                         <Collapse in={expandedMoreDetails}>
-                            <Grid container spacing={2}>
+                            <Grid container spacing={4}>
                                 <Grid item xs={12} md={6}>
                                     <Typography fontWeight="600" mt={2}>
                                         Event details & theme
