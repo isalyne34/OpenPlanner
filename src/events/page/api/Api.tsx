@@ -104,6 +104,8 @@ export const API = ({ event }: APIProps) => {
                         <IconButton
                             size="small"
                             onClick={() => setExpandedAPI(!expandedAPI)}
+                            aria-label="Toggle APIs section"
+                            aria-expanded={expandedAPI}
                             sx={{
                                 transform: expandedAPI ? 'rotate(0deg)' : 'rotate(-90deg)',
                                 transition: '0.3s',
@@ -151,6 +153,8 @@ export const API = ({ event }: APIProps) => {
                         <IconButton
                             size="small"
                             onClick={() => setExpandedWebsite(!expandedWebsite)}
+                            aria-label="Toggle Website section"
+                            aria-expanded={expandedWebsite}
                             sx={{
                                 transform: expandedWebsite ? 'rotate(0deg)' : 'rotate(-90deg)',
                                 transition: '0.3s',
@@ -180,6 +184,8 @@ export const API = ({ event }: APIProps) => {
                         <IconButton
                             size="small"
                             onClick={() => setExpandedFAQ(!expandedFAQ)}
+                            aria-label="Toggle FAQ section"
+                            aria-expanded={expandedFAQ}
                             sx={{
                                 transform: expandedFAQ ? 'rotate(0deg)' : 'rotate(-90deg)',
                                 transition: '0.3s',
@@ -226,6 +232,8 @@ export const API = ({ event }: APIProps) => {
                         <IconButton
                             size="small"
                             onClick={() => setExpandedDeploy(!expandedDeploy)}
+                            aria-label="Toggle Deployments & Repository section"
+                            aria-expanded={expandedDeploy}
                             sx={{
                                 transform: expandedDeploy ? 'rotate(0deg)' : 'rotate(-90deg)',
                                 transition: '0.3s',
