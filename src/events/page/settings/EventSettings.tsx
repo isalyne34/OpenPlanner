@@ -26,7 +26,6 @@ import { SaveShortcut } from '../../../components/form/SaveShortcut'
 import { EventSettingsFormatCategoriesGrid } from './EventSettingsFormatCategoriesGrid'
 import { ImageTextFieldElement } from '../../../components/form/ImageTextFieldElement'
 import { TextFieldElementPrivate } from '../../../components/form/TextFieldElementPrivate'
-import { Title } from '@mui/icons-material'
 
 const schema = yup
     .object({
