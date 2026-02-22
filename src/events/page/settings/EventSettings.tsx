@@ -82,8 +82,7 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                     <Card sx={{ paddingX: 2 }}>
                         <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', pb: 2 }}>
                             <Typography fontSize="large" sx={{ mt: 2 }}>
-                                {' '}
-                                General Information{' '}
+                                General Information
                             </Typography>
                             <IconButton
                                 size="small"
@@ -161,8 +160,7 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                     <Card sx={{ paddingX: 2, mt: 4 }}>
                         <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', pb: 2 }}>
                             <Typography fontSize="large" sx={{ mt: 2 }}>
-                                {' '}
-                                More details{' '}
+                                More details
                             </Typography>
                             <IconButton
                                 size="small"
@@ -342,8 +340,7 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                     <Card sx={{ paddingX: 2, mt: 4 }}>
                         <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', pb: 2 }}>
                             <Typography fontSize="large" sx={{ mt: 2 }}>
-                                {' '}
-                                Tracks, formats & categories{' '}
+                                Tracks, formats & categories
                             </Typography>
                             <IconButton
                                 size="small"
@@ -404,7 +401,6 @@ export const EventSettings = ({ event }: EventSettingsProps) => {
                             setLocation('../../')
                         }}>
                         <DialogContentText id="alert-dialog-description">
-                            {' '}
                             Delete event and all data within it. This is final and cannot be undone.
                         </DialogContentText>
                     </ConfirmDialog>
